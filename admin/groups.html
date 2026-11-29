@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Manage Groups</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-groups.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html" class="active">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Manage Groups</h1>
+                <p>Manage cooperative groups and monitor their activities.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <h2>Group Management Overview</h2>
+
+                <p>
+                    View registered groups, monitor membership and manage group status.
+                </p>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="group-summary">
+
+                <div class="summary-card">
+                    <h3>Total Groups</h3>
+                    <p id="totalGroups">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Active Groups</h3>
+                    <p id="activeGroups">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Groups</h3>
+                    <p id="pendingGroups">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Total Members</h3>
+                    <p id="totalGroupMembers">0</p>
+                </div>
+
+            </div>
+
+
+            <!-- GROUP RECORDS -->
+            <div class="dashboard-panel">
+
+                <div class="group-heading">
+
+                    <div>
+                        <h2>Registered Groups</h2>
+                        <p>Review and manage all cooperative groups.</p>
+                    </div>
+
+                    <button type="button" id="addGroupBtn">
+                        Register New Group
+                    </button>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="group-actions">
+
+                    <input
+                        type="text"
+                        id="groupSearch"
+                        placeholder="Search group name or registration number..."
+                    >
+
+                    <select id="groupStatusFilter">
+
+                        <option value="all">All Groups</option>
+                        <option value="active">Active</option>
+                        <option value="pending">Pending</option>
+                        <option value="suspended">Suspended</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- GROUP TABLE -->
+                <div class="table-container">
+
+                    <table class="group-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Group ID</th>
+                                <th>Group Name</th>
+                                <th>Registration No.</th>
+                                <th>Cooperative</th>
+                                <th>Leader</th>
+                                <th>Members</th>
+                                <th>Date Registered</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="groupsTable">
+
+                            <!-- JavaScript will display groups here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION SECTION -->
+            <div class="group-information">
+
+                <h3>Group Administration</h3>
+
+                <p>
+                    Administrators can register new groups, review group information,
+                    monitor membership and manage group registration status.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/admin-groups.js"></script>
+
+</body>
+</html>

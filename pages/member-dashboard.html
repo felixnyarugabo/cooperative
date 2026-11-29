@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Member Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <h2>MASFA</h2>
+                <p>Member Portal</p>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="savings.html">My Savings</a>
+                <a href="contributions.html">Contributions</a>
+                <a href="loans.html">My Loans</a>
+                <a href="repayments.html">Loan Repayments</a>
+                <a href="groups.html">My Groups</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="login.html" class="logout-link" id="logoutBtn">Logout</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <!-- HEADER -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Member Dashboard</h1>
+                    <p>Welcome to your MASFA member portal.</p>
+                </div>
+
+                <div class="header-profile">
+
+                    <div class="profile-avatar" id="memberInitials">M</div>
+
+                    <div>
+                        <strong id="memberName">Member</strong>
+                        <br>
+                        <small>Cooperative Member</small>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+                <div class="page-heading">
+                    <h2>My Account Overview</h2>
+                    <p>Review your savings, contributions and loan information.</p>
+                </div>
+
+
+                <!-- SUMMARY CARDS -->
+                <div class="summary-grid">
+
+                    <div class="summary-card">
+                        <h3>My Savings</h3>
+                        <h2 id="totalSavings">KES 0.00</h2>
+                        <span>Total approved savings</span>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>My Contributions</h3>
+                        <h2 id="totalContributions">KES 0.00</h2>
+                        <span>Total approved contributions</span>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Outstanding Loan</h3>
+                        <h2 id="loanBalance">KES 0.00</h2>
+                        <span>Current loan balance</span>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Pending Requests</h3>
+                        <h2 id="pendingRequests">0</h2>
+                        <span>Requests awaiting review</span>
+                    </div>
+
+                </div>
+
+
+                <!-- DASHBOARD PANELS -->
+                <div class="dashboard-sections">
+
+                    <!-- ACCOUNT INFORMATION -->
+                    <section class="dashboard-panel">
+
+                        <h2>My Membership</h2>
+
+                        <div class="member-information">
+
+                            <p>
+                                <strong>Full Name:</strong>
+                                <span id="memberFullName">Loading...</span>
+                            </p>
+
+                            <p>
+                                <strong>Email:</strong>
+                                <span id="memberEmail">Loading...</span>
+                            </p>
+
+                            <p>
+                                <strong>Membership Number:</strong>
+                                <span id="membershipNumber">Not available</span>
+                            </p>
+
+                            <p>
+                                <strong>Membership Status:</strong>
+                                <span id="memberStatus">Loading...</span>
+                            </p>
+
+                        </div>
+
+                        <a href="profile.html" class="btn-primary">View My Profile</a>
+
+                    </section>
+
+
+                    <!-- QUICK ACTIONS -->
+                    <section class="dashboard-panel">
+
+                        <h2>Quick Actions</h2>
+
+                        <div class="quick-actions">
+
+                            <a href="savings.html" class="action-link">
+                                View Savings
+                            </a>
+
+                            <a href="contributions.html" class="action-link">
+                                View Contributions
+                            </a>
+
+                            <a href="loans.html" class="action-link">
+                                Apply for a Loan
+                            </a>
+
+                            <a href="repayments.html" class="action-link">
+                                Make Repayment
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- RECENT ACTIVITIES -->
+                <section class="dashboard-panel">
+
+                    <h2>Recent Account Activities</h2>
+
+                    <div id="recentActivities">
+                        Loading recent activities...
+                    </div>
+
+                </section>
+
+
+                <!-- NOTIFICATIONS -->
+                <section class="dashboard-panel">
+
+                    <h2>Notifications</h2>
+
+                    <div id="memberNotifications">
+                        Loading notifications...
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- SHARED JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+    <!-- MEMBER DASHBOARD JAVASCRIPT -->
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

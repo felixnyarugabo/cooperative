@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/admin-dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html" class="active">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+ <a href="member-approvals.html">Registration Approvals</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">Settings</a>
+           
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Administration Dashboard</h1>
+                <p>Manage and monitor the MASFA cooperative platform.</p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-avatar">A</div>
+
+                <div>
+                    <strong id="adminName">System Administrator</strong>
+                    <br>
+                    <small>Administrator</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h2>Platform Overview</h2>
+                <p>Current statistics from the MASFA system.</p>
+            </div>
+
+
+            <!-- MAIN SUMMARY CARDS -->
+            <div class="admin-summary-grid">
+
+                <div class="admin-summary-card">
+
+                    <div class="summary-icon">M</div>
+
+                    <p>Total Members</p>
+
+                    <h2 id="totalMembers">0</h2>
+
+                    <span>Registered platform members</span>
+
+                </div>
+
+
+                <div class="admin-summary-card">
+
+                    <div class="summary-icon">C</div>
+
+                    <p>Total Cooperatives</p>
+
+                    <h2 id="totalCooperatives">0</h2>
+
+                    <span>Registered cooperatives</span>
+
+                </div>
+
+
+                <div class="admin-summary-card">
+
+                    <div class="summary-icon">S</div>
+
+                    <p>Total Savings</p>
+
+                    <h2 id="totalSavings">KES 0.00</h2>
+
+                    <span>Total recorded savings</span>
+
+                </div>
+
+
+                <div class="admin-summary-card">
+
+                    <div class="summary-icon">L</div>
+
+                    <p>Active Loan Balance</p>
+
+                    <h2 id="activeLoans">KES 0.00</h2>
+
+                    <span>Outstanding loan balance</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- DASHBOARD SECTIONS -->
+            <div class="admin-dashboard-sections">
+
+
+                <!-- PENDING APPROVALS -->
+                <section class="admin-panel">
+
+                    <div class="admin-panel-heading">
+
+                        <h2>Pending Approvals</h2>
+
+                        <p>Records requiring administrator attention.</p>
+
+                    </div>
+
+
+                    <div class="admin-secondary-grid">
+
+                        <div class="admin-stat-card">
+
+                            <p>Pending Loan Applications</p>
+
+                            <h2 id="pendingLoans">0</h2>
+
+                        </div>
+
+
+                        <div class="admin-stat-card">
+
+                            <p>Pending Contributions</p>
+
+                            <h2 id="pendingContributions">0</h2>
+
+                        </div>
+
+
+                        <div class="admin-stat-card">
+
+                            <p>Pending Members</p>
+
+                            <h2 id="pendingMembers">0</h2>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- RECENT ACTIVITIES -->
+                <section class="admin-panel">
+
+                    <div class="admin-panel-heading">
+
+                        <h2>Recent Platform Activities</h2>
+
+                        <p>Latest actions recorded on the platform.</p>
+
+                    </div>
+
+                    <div id="recentActivities" class="admin-activity-list">
+                        Loading recent activities...
+                    </div>
+
+                </section>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- SHARED FUNCTIONS MUST LOAD FIRST -->
+<script src="../js/main.js"></script>
+
+<!-- ADMIN DASHBOARD LOGIC -->
+<script src="../js/admin-dashboard.js"></script>
+
+</body>
+</html>

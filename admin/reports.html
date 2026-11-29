@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Reports</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-reports.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html" class="active">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Reports & Analytics</h1>
+                <p>Review MASFA financial and membership performance.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <h2>Management Reports</h2>
+
+                <p>
+                    Monitor organizational performance and review important records.
+                </p>
+
+            </div>
+
+
+            <!-- REPORT SUMMARY -->
+            <div class="report-summary">
+
+                <div class="summary-card">
+                    <h3>Total Members</h3>
+                    <p id="totalMembers">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Total Savings</h3>
+                    <p id="totalSavings">KSh 0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Total Contributions</h3>
+                    <p id="totalContributions">KSh 0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Outstanding Loans</h3>
+                    <p id="outstandingLoans">KSh 0</p>
+                </div>
+
+            </div>
+
+
+            <!-- REPORT FILTERS -->
+            <div class="dashboard-panel">
+
+                <div class="report-heading">
+
+                    <div>
+                        <h2>Generate Report</h2>
+                        <p>Select the report category and reporting period.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="reportForm">
+
+                    <div class="report-filter-grid">
+
+                        <div class="form-group">
+
+                            <label for="reportType">Report Category</label>
+
+                            <select id="reportType" required>
+
+                                <option value="">Select report</option>
+                                <option value="members">Membership Report</option>
+                                <option value="savings">Savings Report</option>
+                                <option value="contributions">Contributions Report</option>
+                                <option value="loans">Loans Report</option>
+                                <option value="repayments">Repayments Report</option>
+                                <option value="cooperatives">Cooperatives Report</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="startDate">Start Date</label>
+
+                            <input type="date" id="startDate" required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="endDate">End Date</label>
+
+                            <input type="date" id="endDate" required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="report-form-actions">
+
+                        <button type="submit">
+                            Generate Report
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- REPORT RESULTS -->
+            <div class="dashboard-panel">
+
+                <div class="report-heading">
+
+                    <div>
+                        <h2>Report Results</h2>
+                        <p id="reportDescription">
+                            Generated report information will appear here.
+                        </p>
+                    </div>
+
+                    <button type="button" id="printReportBtn">
+                        Print Report
+                    </button>
+
+                </div>
+
+
+                <div class="report-result">
+
+                    <div class="report-result-header">
+
+                        <h3 id="resultTitle">No Report Generated</h3>
+
+                        <p id="resultPeriod">Select a report category and date range.</p>
+
+                    </div>
+
+
+                    <div class="table-container">
+
+                        <table class="report-table">
+
+                            <thead id="reportTableHead">
+
+                                <tr>
+                                    <th>Report Information</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="reportTableBody">
+
+                                <tr>
+                                    <td>No report data available.</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION SECTION -->
+            <div class="report-information">
+
+                <h3>Reporting and Accountability</h3>
+
+                <p>
+                    Reports help administrators monitor financial activities,
+                    evaluate cooperative performance and support transparent
+                    decision-making within MASFA.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/admin-reports.js"></script>
+
+</body>
+</html>

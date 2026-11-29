@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASFA | My Contributions</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/contributions.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="savings.html">My Savings</a>
+            <a href="contributions.html" class="active">Contributions</a>
+            <a href="loans.html">My Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">My Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>My Contributions</h2>
+                <p>Track your cooperative contributions</p>
+            </div>
+
+            <div class="header-profile">
+                <span id="memberName">Member</span>
+                <div class="profile-avatar">M</div>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h1>Contribution Overview</h1>
+                <p>Monitor your payments and contribution history.</p>
+            </div>
+
+            <div class="contribution-summary">
+
+                <div class="contribution-card main-contribution">
+                    <p>Total Contributions</p>
+                    <h2 id="totalContributions">KSh 22,000</h2>
+                    <span>Your total contribution amount</span>
+                </div>
+
+                <div class="contribution-card">
+                    <p>This Month</p>
+                    <h2 id="monthlyContribution">KSh 2,000</h2>
+                    <span>Contributed this month</span>
+                </div>
+
+                <div class="contribution-card">
+                    <p>Pending Contributions</p>
+                    <h2 id="pendingContributions">KSh 1,000</h2>
+                    <span>Awaiting confirmation</span>
+                </div>
+
+            </div>
+
+            <div class="contribution-panel">
+
+                <div class="contribution-heading">
+                    <div>
+                        <h2>Contribution History</h2>
+                        <p>Review your previous contributions.</p>
+                    </div>
+
+                    <select id="contributionFilter">
+                        <option value="all">All Contributions</option>
+                        <option value="approved">Approved</option>
+                        <option value="pending">Pending</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table class="contribution-table">
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="contributionsHistory">
+                            <tr>
+                                <td>CON-001</td>
+                                <td>20 Nov 2026</td>
+                                <td>Monthly Contribution</td>
+                                <td>KSh 2,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>CON-002</td>
+                                <td>15 Nov 2026</td>
+                                <td>Development Contribution</td>
+                                <td>KSh 5,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>CON-003</td>
+                                <td>10 Nov 2026</td>
+                                <td>Monthly Contribution</td>
+                                <td>KSh 2,000</td>
+                                <td><span class="pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>CON-004</td>
+                                <td>05 Nov 2026</td>
+                                <td>Emergency Contribution</td>
+                                <td>KSh 1,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <div class="contribution-information">
+                <h3>Contribution Information</h3>
+                <p>
+                    Contributions help members support cooperative activities
+                    and achieve shared financial goals.
+                </p>
+                <p>
+                    Contact your cooperative administrator if you notice
+                    an incorrect contribution record.
+                </p>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/contributions.js"></script>
+</body>
+</html>

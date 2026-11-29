@@ -1,0 +1,127 @@
+
+/* ==========================================
+   MASFA PRIVACY POLICY
+========================================== */
+
+.privacy-page {
+    background: var(--background);
+}
+
+/* PAGE HEADER */
+
+.privacy-header {
+    padding: 55px 20px;
+    text-align: center;
+    background: var(--primary-light);
+}
+
+.privacy-header .eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-dark);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.privacy-header h1 {
+    color: var(--primary-dark);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.privacy-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* MAIN CONTENT */
+
+.privacy-container {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.privacy-content {
+    background: var(--white);
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* POLICY SECTIONS */
+
+.privacy-section {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.privacy-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.privacy-section h2 {
+    color: var(--primary-dark);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.privacy-section p {
+    color: var(--text);
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.privacy-section ul {
+    padding-left: 25px;
+    color: var(--text);
+    line-height: 2;
+}
+
+/* IMPORTANT NOTICE */
+
+.privacy-notice {
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.privacy-footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .privacy-header {
+        padding: 40px 15px;
+    }
+
+    .privacy-header h1 {
+        font-size: 28px;
+    }
+
+    .privacy-content {
+        padding: 22px;
+    }
+
+    .privacy-section h2 {
+        font-size: 18px;
+    }
+
+}

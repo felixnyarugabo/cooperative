@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | System Settings</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-settings.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html" class="active">System Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>System Settings</h1>
+                <p>Manage and configure the MASFA platform.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <h2>Platform Configuration</h2>
+
+                <p>
+                    Manage organization details, notifications and system preferences.
+                </p>
+
+            </div>
+
+
+            <!-- ORGANIZATION SETTINGS -->
+            <div class="dashboard-panel">
+
+                <div class="settings-heading">
+
+                    <div>
+                        <h2>Organization Information</h2>
+                        <p>Manage MASFA organization details.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="organizationForm">
+
+                    <div class="settings-form-grid">
+
+                        <div class="form-group">
+
+                            <label for="organizationName">Organization Name</label>
+
+                            <input
+                                type="text"
+                                id="organizationName"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="organizationEmail">Official Email</label>
+
+                            <input
+                                type="email"
+                                id="organizationEmail"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="organizationPhone">Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="organizationPhone"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="organizationLocation">Head Office Location</label>
+
+                            <input
+                                type="text"
+                                id="organizationLocation"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+
+                            <label for="organizationDescription">Organization Description</label>
+
+                            <textarea
+                                id="organizationDescription"
+                                rows="4"
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-actions">
+
+                        <button type="submit">
+                            Save Organization Settings
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- NOTIFICATION SETTINGS -->
+            <div class="dashboard-panel">
+
+                <div class="settings-heading">
+
+                    <div>
+                        <h2>Notification Settings</h2>
+                        <p>Choose which platform notifications should be enabled.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="notificationForm">
+
+                    <div class="settings-options">
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>New Member Notifications</h3>
+                                <p>Receive notifications when new members register.</p>
+                            </div>
+
+                            <input type="checkbox" id="memberNotifications" checked>
+
+                        </div>
+
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>Loan Application Notifications</h3>
+                                <p>Receive notifications when members apply for loans.</p>
+                            </div>
+
+                            <input type="checkbox" id="loanNotifications" checked>
+
+                        </div>
+
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>Contribution Notifications</h3>
+                                <p>Receive notifications about member contributions.</p>
+                            </div>
+
+                            <input type="checkbox" id="contributionNotifications" checked>
+
+                        </div>
+
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>Repayment Notifications</h3>
+                                <p>Receive notifications about loan repayments.</p>
+                            </div>
+
+                            <input type="checkbox" id="repaymentNotifications" checked>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-actions">
+
+                        <button type="submit">
+                            Save Notification Settings
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- SYSTEM PREFERENCES -->
+            <div class="dashboard-panel">
+
+                <div class="settings-heading">
+
+                    <div>
+                        <h2>System Preferences</h2>
+                        <p>Configure basic platform preferences.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="systemForm">
+
+                    <div class="settings-form-grid">
+
+                        <div class="form-group">
+
+                            <label for="systemName">System Name</label>
+
+                            <input
+                                type="text"
+                                id="systemName"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="currency">Currency</label>
+
+                            <select id="currency">
+
+                                <option value="KES">Kenyan Shilling (KES)</option>
+                                <option value="USD">US Dollar (USD)</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="dateFormat">Date Format</label>
+
+                            <select id="dateFormat">
+
+                                <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+                                <option value="MM/DD/YYYY">MM/DD/YYYY</option>
+                                <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-actions">
+
+                        <button type="submit">
+                            Save System Preferences
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- SECURITY SETTINGS -->
+            <div class="dashboard-panel">
+
+                <div class="settings-heading">
+
+                    <div>
+                        <h2>Security Settings</h2>
+                        <p>Manage basic account security preferences.</p>
+                    </div>
+
+                </div>
+
+
+                <form id="securityForm">
+
+                    <div class="settings-options">
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>Two-Factor Authentication</h3>
+                                <p>Require an additional verification step during login.</p>
+                            </div>
+
+                            <input type="checkbox" id="twoFactorAuth">
+
+                        </div>
+
+
+                        <div class="settings-option">
+
+                            <div>
+                                <h3>Login Notifications</h3>
+                                <p>Receive notifications when an administrator logs in.</p>
+                            </div>
+
+                            <input type="checkbox" id="loginNotifications" checked>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-actions">
+
+                        <button type="submit">
+                            Save Security Settings
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- SETTINGS INFORMATION -->
+            <div class="settings-information">
+
+                <h3>System Administration</h3>
+
+                <p>
+                    System settings help administrators manage the MASFA platform.
+                    Changes to important security and financial settings should
+                    be reviewed carefully before implementation.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/admin-settings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+
+.repayment-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.repayment-card {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.repayment-card p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.repayment-card h2 {
+    color: var(--primary-dark);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.repayment-card span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.main-repayment-card {
+    background: var(--primary-dark);
+}
+
+.main-repayment-card p,
+.main-repayment-card h2,
+.main-repayment-card span {
+    color: var(--white);
+}
+
+.repayment-panel {
+    background: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.repayment-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.repayment-heading h2 {
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.repayment-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.repayment-heading select {
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+}
+
+.repayment-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.repayment-table th,
+.repayment-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.repayment-table th {
+    color: var(--muted);
+    background: var(--background);
+}
+
+.repayment-table td {
+    color: var(--text);
+}
+
+.approved,
+.pending {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.approved {
+    color: #087A50;
+    background: #E8F5EE;
+}
+
+.pending {
+    color: #9A6700;
+    background: #FFF4D6;
+}
+
+.repayment-information {
+    padding: 25px;
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius);
+}
+
+.repayment-information h3 {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+.repayment-information p {
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+    .repayment-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .repayment-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .repayment-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .repayment-heading select {
+        width: 100%;
+    }
+
+    .repayment-panel {
+        padding: 15px;
+    }
+}
+
+
+/* ==========================================
+   REPAYMENT PAGE IMPROVEMENTS
+========================================== */
+
+/* Card hover effect */
+.repayment-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.repayment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table hover effect */
+.repayment-table tbody tr:hover {
+    background: var(--background);
+}
+
+/* Filter focus */
+.repayment-heading select:focus {
+    outline: 3px solid var(--primary-light);
+    border-color: var(--primary);
+}
+
+/* Responsive table */
+.repayment-panel {
+    min-width: 0;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}

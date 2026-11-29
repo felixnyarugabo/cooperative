@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Loan Applications</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-loans.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html" class="active">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Loan Applications</h1>
+                <p>Review and manage member loan applications.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <div>
+                    <h2>Loan Management Overview</h2>
+                    <p>Monitor applications, approvals and outstanding loans.</p>
+                </div>
+
+            </div>
+
+
+            <!-- LOAN SUMMARY -->
+            <div class="loan-summary">
+
+                <div class="loan-card">
+                    <p>Total Applications</p>
+                    <h2 id="totalApplications">0</h2>
+                    <span>All submitted applications</span>
+                </div>
+
+                <div class="loan-card">
+                    <p>Pending Applications</p>
+                    <h2 id="pendingApplications">0</h2>
+                    <span>Awaiting review</span>
+                </div>
+
+                <div class="loan-card">
+                    <p>Approved Loans</p>
+                    <h2 id="approvedLoans">0</h2>
+                    <span>Successfully approved</span>
+                </div>
+
+                <div class="loan-card">
+                    <p>Total Loan Amount</p>
+                    <h2 id="totalLoanAmount">KSh 0</h2>
+                    <span>Total approved loan value</span>
+                </div>
+
+            </div>
+
+
+            <!-- LOAN APPLICATIONS TABLE -->
+            <div class="loan-panel">
+
+                <div class="loan-heading">
+
+                    <div>
+                        <h2>Member Loan Applications</h2>
+                        <p>Review submitted applications and their details.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="loan-actions">
+
+                    <input
+                        type="search"
+                        id="loanSearch"
+                        placeholder="Search member or application number..."
+                    >
+
+                    <select id="loanStatusFilter">
+
+                        <option value="all">All Applications</option>
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table class="loan-table">
+
+                        <thead>
+                            <tr>
+                                <th>Application No.</th>
+                                <th>Member Name</th>
+                                <th>Membership No.</th>
+                                <th>Loan Amount</th>
+                                <th>Repayment Period</th>
+                                <th>Date Applied</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="loanApplicationsTable">
+
+                            <!-- JavaScript will display loan applications here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION -->
+            <div class="loan-information">
+
+                <h3>Loan Administration Information</h3>
+
+                <p>
+                    Administrators should carefully review loan applications
+                    before approving or rejecting requests.
+                </p>
+
+                <p>
+                    Ensure that member information and loan details are
+                    properly verified before making a decision.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/admin-loans.js"></script>
+
+</body>
+</html>

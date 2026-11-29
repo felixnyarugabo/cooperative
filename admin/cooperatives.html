@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Manage Cooperatives</title>
+
+    <!-- CSS FILES -->
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <link rel="stylesheet" href="../css/admin-cooperatives.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ======================================
+         SIDEBAR
+    ======================================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+
+            <h2>MASFA</h2>
+
+            <p>Administration Portal</p>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="members.html">
+                Manage Members
+            </a>
+
+            <a href="cooperatives.html" class="active">
+                Cooperatives
+            </a>
+
+            <a href="savings.html">
+                Savings
+            </a>
+
+            <a href="contributions.html">
+                Contributions
+            </a>
+
+            <a href="loans.html">
+                Loan Applications
+            </a>
+
+            <a href="repayments.html">
+                Repayments
+            </a>
+
+            <a href="groups.html">
+                Manage Groups
+            </a>
+
+            <a href="announcements.html">
+                Announcements
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+            <a href="profile.html">
+                Admin Profile
+            </a>
+
+            <a href="settings.html">
+                System Settings
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a href="../login.html" class="logout-link">
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- ==================================
+             HEADER
+        =================================== -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <h2>Manage Cooperatives</h2>
+
+                <p>
+                    Monitor and manage registered cooperatives.
+                </p>
+
+            </div>
+
+
+            <div class="header-profile">
+
+                <span id="adminName">
+                    Administrator
+                </span>
+
+                <div class="profile-avatar">
+                    A
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================
+             PAGE CONTENT
+        =================================== -->
+
+        <section class="dashboard-content">
+
+
+            <!-- PAGE HEADING -->
+
+            <div class="page-heading">
+
+                <h1>Cooperative Management</h1>
+
+                <p>
+                    Manage cooperative registration, approval and account status.
+                </p>
+
+            </div>
+
+
+            <!-- ==================================
+                 COOPERATIVE SUMMARY
+            =================================== -->
+
+            <div class="cooperative-summary">
+
+
+                <!-- TOTAL COOPERATIVES -->
+
+                <div class="cooperative-stat-card">
+
+                    <p>Total Cooperatives</p>
+
+                    <h2 id="totalCooperatives">0</h2>
+
+                </div>
+
+
+                <!-- ACTIVE COOPERATIVES -->
+
+                <div class="cooperative-stat-card">
+
+                    <p>Active Cooperatives</p>
+
+                    <h2 id="activeCooperatives">0</h2>
+
+                </div>
+
+
+                <!-- PENDING COOPERATIVES -->
+
+                <div class="cooperative-stat-card">
+
+                    <p>Pending Approval</p>
+
+                    <h2 id="pendingCooperatives">0</h2>
+
+                </div>
+
+
+                <!-- SUSPENDED COOPERATIVES -->
+
+                <div class="cooperative-stat-card">
+
+                    <p>Suspended Cooperatives</p>
+
+                    <h2 id="suspendedCooperatives">0</h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================
+                 COOPERATIVE MANAGEMENT PANEL
+            =================================== -->
+
+            <div class="cooperatives-panel">
+
+
+                <!-- PANEL HEADING -->
+
+                <div class="cooperatives-toolbar">
+
+                    <div>
+
+                        <h2>All Cooperatives</h2>
+
+                        <p>
+                            Search and manage registered cooperatives.
+                        </p>
+
+                    </div>
+
+
+                    <!-- REGISTER BUTTON -->
+
+                    <button
+                        type="button"
+                        id="registerCooperativeBtn"
+                    >
+
+                        + Register Cooperative
+
+                    </button>
+
+                </div>
+
+
+                <!-- ==================================
+                     SEARCH AND FILTER
+                =================================== -->
+
+                <div class="cooperative-filters">
+
+
+                    <!-- SEARCH -->
+
+                    <input
+                        type="search"
+                        id="cooperativeSearch"
+                        placeholder="Search by name, registration number or location..."
+                    >
+
+
+                    <!-- STATUS FILTER -->
+
+                    <select id="cooperativeStatusFilter">
+
+                        <option value="all">
+                            All Statuses
+                        </option>
+
+                        <option value="active">
+                            Active
+                        </option>
+
+                        <option value="pending">
+                            Pending
+                        </option>
+
+                        <option value="suspended">
+                            Suspended
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ==================================
+                     COOPERATIVE TABLE
+                =================================== -->
+
+                <div class="table-container">
+
+                    <table class="cooperatives-table">
+
+
+                        <!-- TABLE HEADER -->
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Cooperative Name
+                                </th>
+
+                                <th>
+                                    Registration No.
+                                </th>
+
+                                <th>
+                                    Location
+                                </th>
+
+                                <th>
+                                    Members
+                                </th>
+
+                                <th>
+                                    Date Registered
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Actions
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <!-- TABLE BODY -->
+
+                        <tbody id="cooperativesTable">
+
+                            <tr>
+
+                                <td colspan="7">
+                                    Loading cooperatives...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ======================================
+     JAVASCRIPT FILES
+======================================= -->
+
+<!-- SHARED FUNCTIONS MUST LOAD FIRST -->
+
+<script src="../js/main.js"></script>
+
+
+<!-- COOPERATIVE MANAGEMENT -->
+
+<script src="../js/admin-cooperatives.js"></script>
+
+
+</body>
+
+</html>

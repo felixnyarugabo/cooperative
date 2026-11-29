@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | My Profile</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/profile.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="savings.html">My Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">My Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">My Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="profile.html" class="active">My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h2>My Profile</h2>
+                <p>Manage your personal account information</p>
+            </div>
+
+            <div class="header-profile">
+                <span id="headerMemberName">Member</span>
+                <div class="profile-avatar" id="headerProfileInitials">M</div>
+            </div>
+
+        </header>
+
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h1>Personal Information</h1>
+                <p>View and manage your cooperative membership details.</p>
+            </div>
+
+            <div class="profile-layout">
+
+                <div class="profile-overview">
+
+                    <div class="profile-avatar-large" id="profileInitials">
+                        M
+                    </div>
+
+                    <h2 id="profileName">Loading profile...</h2>
+
+                    <p id="profileEmail">Loading email...</p>
+
+                    <span class="profile-status" id="profileStatus">
+                        Loading status...
+                    </span>
+
+                    <div class="profile-membership">
+
+                        <p>Membership Number</p>
+
+                        <h3 id="profileMembership">
+                            Loading...
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="profile-details">
+
+                    <div class="profile-section-heading">
+
+                        <div>
+                            <h2>Personal Details</h2>
+                            <p>Your registered personal information.</p>
+                        </div>
+
+                        <button type="button" id="editProfileBtn">
+                            Edit Profile
+                        </button>
+
+                    </div>
+
+                    <div class="profile-information-grid">
+
+                        <div class="profile-field">
+                            <label>Full Name</label>
+                            <p id="fullName">Loading...</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Email Address</label>
+                            <p id="emailAddress">Loading...</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Phone Number</label>
+                            <p id="phoneNumber">Loading...</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Gender</label>
+                            <p id="gender">Not provided</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Date of Birth</label>
+                            <p id="dateOfBirth">Not provided</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Membership Date</label>
+                            <p id="membershipDate">Loading...</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>County</label>
+                            <p id="county">Not provided</p>
+                        </div>
+
+                        <div class="profile-field">
+                            <label>Residential Address</label>
+                            <p id="address">Not provided</p>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-security">
+
+                        <div>
+                            <h3>Account Security</h3>
+                            <p>Keep your account credentials secure.</p>
+                        </div>
+
+                        <button type="button" id="changePasswordBtn">
+                            Change Password
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Shared functions must load before page-specific JavaScript. -->
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+
+<script src="/cooperative-platform/frontend/js/profile.js"></script>
+
+</body>
+</html>

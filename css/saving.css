@@ -1,0 +1,276 @@
+
+/* SAVINGS SUMMARY */
+
+.savings-summary {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.savings-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    box-shadow: var(--shadow);
+}
+
+.savings-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.savings-card h1,
+.savings-card h2 {
+    color: var(--primary-dark);
+    margin: 15px 0;
+}
+
+.savings-card h1 {
+    font-size: 32px;
+}
+
+.savings-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.main-savings-card {
+    background: var(--primary-dark);
+}
+
+.main-savings-card p,
+.main-savings-card span {
+    color: var(--accent);
+}
+
+.main-savings-card h1 {
+    color: var(--white);
+}
+
+
+/* SAVINGS ACTIONS */
+
+.savings-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 25px;
+}
+
+.savings-actions p,
+.history-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.savings-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.deposit-btn,
+.withdraw-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.deposit-btn {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.withdraw-btn {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+
+/* SAVINGS HISTORY */
+
+.savings-history {
+    margin-bottom: 25px;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.history-heading select {
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.savings-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.savings-table th,
+.savings-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.savings-table th {
+    background: var(--background);
+    color: var(--muted);
+}
+
+.deposit-amount {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.withdrawal-amount {
+    color: #D9534F;
+    font-weight: 600;
+}
+
+
+/* TRANSACTION STATUS */
+
+.approved,
+.pending {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.approved {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.pending {
+    background: #FFF4DC;
+    color: #A36B00;
+}
+
+
+/* INFORMATION */
+
+.savings-information {
+    margin-bottom: 25px;
+}
+
+.savings-information ul {
+    padding-left: 20px;
+    color: var(--muted);
+    line-height: 2.2;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .savings-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-savings-card {
+        grid-column: span 2;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .savings-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .main-savings-card {
+        grid-column: auto;
+    }
+
+    .savings-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .savings-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .deposit-btn,
+    .withdraw-btn {
+        width: 100%;
+    }
+
+    .history-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+
+
+/* ==========================================
+   ADDITIONAL SAVINGS IMPROVEMENTS
+========================================== */
+
+/* Savings card hover */
+.savings-card {
+    transition: transform 0.2s ease;
+}
+
+.savings-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Button hover effects */
+.deposit-btn,
+.withdraw-btn {
+    transition: 0.2s ease;
+}
+
+.deposit-btn:hover {
+    background: var(--primary-dark);
+}
+
+.withdraw-btn:hover {
+    background: var(--border);
+}
+
+/* History table hover */
+.savings-table tbody tr:hover {
+    background: var(--background);
+}
+
+/* Filter focus */
+.history-heading select:focus {
+    outline: 1px solid var(--primary);
+    border-color: var(--primary);
+}

@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Member Registration Approvals</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <style>
+        .approval-summary {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .approval-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .approval-card p {
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        .approval-card h2 {
+            font-size: 26px;
+        }
+
+        .approval-panel {
+            background: var(--white);
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        .approval-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .approval-filters {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .approval-filters input,
+        .approval-filters select {
+            padding: 11px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+        }
+
+        .approval-filters input {
+            flex: 1;
+        }
+
+        .approval-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .approval-table th,
+        .approval-table td {
+            padding: 13px;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+        }
+
+        .approval-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .approval-actions button {
+            padding: 7px 11px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .approve-btn {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .reject-btn {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .details-btn {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .correction-btn {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        @media (max-width: 900px) {
+            .approval-summary {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .approval-toolbar,
+            .approval-filters {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .approval-summary {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="member-approvals.html" class="active">
+                Registration Approvals
+            </a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">Settings</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Member Registration Approvals</h1>
+                <p>Review and process new MASFA membership applications.</p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-avatar">A</div>
+
+                <div>
+                    <strong id="adminName">Administrator</strong>
+                    <br>
+                    <small>Administration</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h2>Registration Review Centre</h2>
+                <p>
+                    Review applicant details before approving or rejecting
+                    membership applications.
+                </p>
+            </div>
+
+
+            <!-- SUMMARY -->
+            <div class="approval-summary">
+
+                <div class="approval-card">
+                    <p>Total Applications</p>
+                    <h2 id="totalApplications">0</h2>
+                </div>
+
+                <div class="approval-card">
+                    <p>Pending Review</p>
+                    <h2 id="pendingApplications">0</h2>
+                </div>
+
+                <div class="approval-card">
+                    <p>Approved</p>
+                    <h2 id="approvedApplications">0</h2>
+                </div>
+
+                <div class="approval-card">
+                    <p>Rejected</p>
+                    <h2 id="rejectedApplications">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- APPLICATIONS PANEL -->
+            <section class="approval-panel">
+
+                <div class="approval-toolbar">
+
+                    <div>
+                        <h2>Membership Applications</h2>
+                        <p>Applications submitted by prospective members.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="approval-filters">
+
+                    <input
+                        type="search"
+                        id="applicationSearch"
+                        placeholder="Search applicant name, email or phone..."
+                    >
+
+                    <select id="applicationStatusFilter">
+
+                        <option value="all">All Applications</option>
+                        <option value="pending">Pending Review</option>
+                       <option value="active">Approved</option>
+                        <option value="rejected">Rejected</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- APPLICATION TABLE -->
+                <div class="table-container">
+
+                    <table class="approval-table">
+
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Applicant Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Date Applied</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="applicationsTable">
+
+                            <tr>
+                                <td colspan="7">
+                                    Applications will appear here.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- GUIDELINES -->
+            <section class="approval-panel" style="margin-top: 25px;">
+
+                <h2>Review Guidelines</h2>
+
+                <ul>
+                    <li>Verify the applicant's personal information.</li>
+                    <li>Check that the required registration information is complete.</li>
+                    <li>Approve applications that meet MASFA membership requirements.</li>
+                    <li>Request corrections when information is incomplete.</li>
+                    <li>Reject applications that do not meet membership requirements.</li>
+                </ul>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/member-approvals.js"></script>
+
+</body>
+</html>

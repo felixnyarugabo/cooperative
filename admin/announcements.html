@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Manage Announcements</title>
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/admin-announcements.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html">Dashboard</a>
+
+            <a href="members.html">Manage Members</a>
+
+            <a href="cooperatives.html">Cooperatives</a>
+
+            <a href="savings.html">Savings</a>
+
+            <a href="contributions.html">Contributions</a>
+
+            <a href="loans.html">Loan Applications</a>
+
+            <a href="repayments.html">Repayments</a>
+
+            <a href="groups.html">Manage Groups</a>
+
+            <a href="announcements.html" class="active">
+                Announcements
+            </a>
+
+            <a href="reports.html">Reports</a>
+
+            <a href="profile.html">Admin Profile</a>
+
+            <a href="settings.html">System Settings</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="../login.html">Logout</a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+
+                <h1>Manage Announcements</h1>
+
+                <p>
+                    Create and manage important MASFA communications.
+                </p>
+
+            </div>
+
+            <div class="admin-info">
+
+                <span id="adminName">
+                    System Administrator
+                </span>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <h2>Announcement Overview</h2>
+
+                <p>
+                    Publish updates, communicate with members
+                    and manage announcements.
+                </p>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="announcement-summary">
+
+                <div class="summary-card">
+
+                    <h3>Total Announcements</h3>
+
+                    <p id="totalAnnouncements">0</p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>Published</h3>
+
+                    <p id="publishedAnnouncements">0</p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>Drafts</h3>
+
+                    <p id="draftAnnouncements">0</p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>Archived</h3>
+
+                    <p id="archivedAnnouncements">0</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CREATE ANNOUNCEMENT -->
+            <div class="dashboard-panel">
+
+                <div class="announcement-heading">
+
+                    <div>
+
+                        <h2>Create Announcement</h2>
+
+                        <p>
+                            Prepare a new message for MASFA members.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <form id="announcementForm">
+
+                    <div class="announcement-form-grid">
+
+
+                        <!-- ANNOUNCEMENT TITLE -->
+                        <div class="form-group">
+
+                            <label for="announcementTitle">
+                                Announcement Title
+                            </label>
+
+                            <input
+                                type="text"
+                                id="announcementTitle"
+                                placeholder="Enter announcement title"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- CATEGORY -->
+                        <div class="form-group">
+
+                            <label for="announcementCategory">
+                                Category
+                            </label>
+
+                            <select
+                                id="announcementCategory"
+                                required
+                            >
+
+                                <option value="">
+                                    Select category
+                                </option>
+
+                                <option value="meeting">
+                                    Meeting
+                                </option>
+
+                                <option value="financial">
+                                    Financial Update
+                                </option>
+
+                                <option value="event">
+                                    Event
+                                </option>
+
+                                <option value="general">
+                                    General Notice
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- TARGET AUDIENCE -->
+                        <div class="form-group">
+
+                            <label for="announcementAudience">
+                                Target Audience
+                            </label>
+
+                            <select
+                                id="announcementAudience"
+                                required
+                            >
+
+                                <option value="">
+                                    Select audience
+                                </option>
+
+                                <option value="all">
+                                    All Members
+                                </option>
+
+                                <option value="leaders">
+                                    Group Leaders
+                                </option>
+
+                                <option value="cooperative">
+                                    Cooperative Members
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PUBLICATION STATUS -->
+                        <div class="form-group">
+
+                            <label for="announcementStatus">
+                                Publication Status
+                            </label>
+
+                            <select
+                                id="announcementStatus"
+                                required
+                            >
+
+                                <option value="draft">
+                                    Save as Draft
+                                </option>
+
+                                <option value="published">
+                                    Publish Now
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- ANNOUNCEMENT MESSAGE -->
+                        <div class="form-group full-width">
+
+                            <label for="announcementMessage">
+                                Announcement Message
+                            </label>
+
+                            <textarea
+                                id="announcementMessage"
+                                rows="5"
+                                placeholder="Write your announcement here..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SAVE BUTTON -->
+                    <div class="announcement-form-actions">
+
+                        <button
+                            type="submit"
+                            id="saveAnnouncementBtn"
+                        >
+                            Save Announcement
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- ANNOUNCEMENT RECORDS -->
+            <div class="dashboard-panel">
+
+                <div class="announcement-heading">
+
+                    <div>
+
+                        <h2>Announcement Records</h2>
+
+                        <p>
+                            View, edit and manage existing announcements.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="announcement-actions">
+
+                    <input
+                        type="text"
+                        id="announcementSearch"
+                        placeholder="Search announcement title..."
+                    >
+
+                    <select id="announcementFilter">
+
+                        <option value="all">
+                            All Announcements
+                        </option>
+
+                        <option value="published">
+                            Published
+                        </option>
+
+                        <option value="draft">
+                            Drafts
+                        </option>
+
+                        <option value="archived">
+                            Archived
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ANNOUNCEMENT TABLE -->
+                <div class="table-container">
+
+                    <table class="announcement-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>ID</th>
+
+                                <th>Title</th>
+
+                                <th>Category</th>
+
+                                <th>Audience</th>
+
+                                <th>Date Created</th>
+
+                                <th>Status</th>
+
+                                <th>Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="announcementsTable">
+
+                            <tr>
+
+                                <td colspan="7">
+                                    Loading announcements...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION SECTION -->
+            <div class="announcement-information">
+
+                <h3>Communication Management</h3>
+
+                <p>
+                    Administrators can create announcements, save drafts,
+                    publish important updates and archive outdated notices.
+                    Published announcements will be delivered through
+                    the member portal when member notification integration
+                    is completed.
+                </p>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="../js/admin-announcements.js"></script>
+
+</body>
+</html>

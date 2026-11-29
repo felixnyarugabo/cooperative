@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | My Repayments</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/repayments.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="savings.html">My Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">My Loans</a>
+            <a href="repayments.html" class="active">Repayments</a>
+            <a href="groups.html">My Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h2>My Repayments</h2>
+                <p>Track your loan repayment activities</p>
+            </div>
+
+            <div class="header-profile">
+                <span id="memberName">Member</span>
+                <div class="profile-avatar">M</div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h1>Repayment Overview</h1>
+                <p>Monitor your loan payments and outstanding balances.</p>
+            </div>
+
+
+            <!-- REPAYMENT SUMMARY -->
+            <div class="repayment-summary">
+
+                <div class="repayment-card main-repayment-card">
+
+                    <p>Total Repaid</p>
+
+                    <h2 id="totalRepaid">KSh 0</h2>
+
+                    <span>Total approved payments</span>
+
+                </div>
+
+
+                <div class="repayment-card">
+
+                    <p>Outstanding Balance</p>
+
+                    <h2 id="outstandingBalance">KSh 0</h2>
+
+                    <span>Remaining disbursed loan balance</span>
+
+                </div>
+
+
+                <div class="repayment-card">
+
+                    <p>Next Repayment</p>
+
+                    <h2 id="nextRepayment">Not scheduled</h2>
+
+                    <span>Repayment schedule not yet available</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- REPAYMENT HISTORY -->
+            <div class="repayment-panel">
+
+                <div class="repayment-heading">
+
+                    <div>
+                        <h2>Repayment History</h2>
+                        <p>View your recorded loan payments.</p>
+                    </div>
+
+                    <select id="repaymentFilter">
+
+                        <option value="all">All Payments</option>
+
+                        <option value="approved">Confirmed</option>
+
+                        <option value="pending">Pending</option>
+
+                        <option value="rejected">Rejected</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- REPAYMENT TABLE -->
+                <div class="table-container">
+
+                    <table class="repayment-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Reference</th>
+                                <th>Date</th>
+                                <th>Loan Reference</th>
+                                <th>Amount</th>
+                                <th>Payment Method</th>
+                                <th>Status</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="repaymentHistory">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION -->
+            <div class="repayment-information">
+
+                <h3>Repayment Information</h3>
+
+                <p>
+                    Always use the official payment instructions provided
+                    by your cooperative administrator.
+                </p>
+
+                <p>
+                    Keep your payment confirmation message or receipt
+                    for future reference.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- SHARED JAVASCRIPT MUST LOAD FIRST -->
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+
+<!-- MEMBER REPAYMENTS JAVASCRIPT -->
+<script src="/cooperative-platform/frontend/js/repayments.js"></script>
+
+</body>
+</html>

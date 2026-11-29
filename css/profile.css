@@ -1,0 +1,222 @@
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.profile-overview {
+    height: fit-content;
+    padding: 30px 20px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.profile-avatar-large {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.profile-overview h2 {
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.profile-overview > p {
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.profile-status {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.profile-membership {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.profile-membership p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.profile-membership h3 {
+    color: var(--primary-dark);
+}
+
+.profile-details {
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.profile-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.profile-section-heading h2 {
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.profile-section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.profile-section-heading button,
+.profile-security button {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-section-heading button:hover,
+.profile-security button:hover {
+    background: var(--primary-dark);
+}
+
+.profile-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.profile-field {
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-field label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.profile-field p {
+    color: var(--text);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.profile-security {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    padding: 20px;
+    background: var(--primary-light);
+    border-radius: 12px;
+}
+
+.profile-security h3 {
+    color: var(--primary-dark);
+    margin-bottom: 7px;
+}
+
+.profile-security p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .profile-details {
+        padding: 20px;
+    }
+
+    .profile-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-section-heading,
+    .profile-security {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .profile-section-heading button,
+    .profile-security button {
+        width: 100%;
+    }
+}
+
+
+
+
+/* ==========================================
+   PROFILE PAGE IMPROVEMENTS
+========================================== */
+
+/* Smooth profile card effects */
+.profile-overview,
+.profile-details {
+    transition: box-shadow 0.3s ease;
+}
+
+.profile-overview:hover,
+.profile-details:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Button focus */
+.profile-section-heading button:focus,
+.profile-security button:focus {
+    outline: 3px solid var(--primary-light);
+    outline-offset: 3px;
+}
+
+/* Prevent grid overflow */
+.profile-layout,
+.profile-details,
+.profile-information-grid {
+    min-width: 0;
+}
+
+/* Better small-screen spacing */
+@media (max-width: 600px) {
+    .profile-overview {
+        padding: 25px 15px;
+    }
+}

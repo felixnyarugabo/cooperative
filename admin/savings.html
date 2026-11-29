@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Savings Management</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/savings.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <h2>MASFA</h2>
+                <p>Administration</p>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="members.html">Manage Members</a>
+                <a href="cooperatives.html">Cooperatives</a>
+                <a href="savings.html" class="active">Savings</a>
+                <a href="contributions.html">Contributions</a>
+                <a href="loans.html">Loans</a>
+                <a href="repayments.html">Repayments</a>
+                <a href="groups.html">Groups</a>
+                <a href="announcements.html">Announcements</a>
+                <a href="reports.html">Reports</a>
+                <a href="profile.html">Profile</a>
+                <a href="settings.html">Settings</a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="../login.html">Logout</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Savings Management</h1>
+                    <p>Monitor member savings and transactions.</p>
+                </div>
+
+                <div class="admin-info">
+                    <span id="adminName">System Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- SUMMARY CARDS -->
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+                    <h3>Total Savings</h3>
+                    <p id="totalSavings">KES 0.00</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Accounts</h3>
+                    <p id="activeAccounts">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Members Saving</h3>
+                    <p id="membersSaving">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Withdrawals</h3>
+                    <p id="pendingWithdrawals">0</p>
+                </div>
+
+            </section>
+
+
+            <!-- SAVINGS MANAGEMENT -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Member Savings Records</h2>
+                        <p>View member balances and savings transactions.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="table-controls">
+
+                    <input
+                        type="search"
+                        id="savingsSearch"
+                        placeholder="Search member or membership number..."
+                    >
+
+                    <select id="savingsStatusFilter">
+
+                        <option value="all">All Members</option>
+
+                        <option value="active">Active</option>
+
+                        <option value="pending">Pending</option>
+
+                        <option value="suspended">Suspended</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- SAVINGS TABLE -->
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>#</th>
+                                <th>Member Name</th>
+                                <th>Membership Number</th>
+                                <th>Account Number</th>
+                                <th>Balance</th>
+                                <th>Date Opened</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="savingsTable">
+
+                            <tr>
+                                <td colspan="8">Loading savings records...</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <!-- Load shared functions first. -->
+    <script src="/cooperative-platform/frontend/js/main.js"></script>
+
+    <!-- Load savings management functionality second. -->
+    <script src="/cooperative-platform/frontend/js/saving.js"></script>
+
+</body>
+
+</html>

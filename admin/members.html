@@ -1,0 +1,186 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASFA | Manage Members</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-members.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html" class="active">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h2>Manage Members</h2>
+                <p>View and manage cooperative members</p>
+            </div>
+
+            <div class="header-profile">
+                <span id="adminName">Administrator</span>
+                <div class="profile-avatar">A</div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h1>Member Management</h1>
+                <p>
+                    Manage registration, membership status and member records.
+                </p>
+            </div>
+
+
+            <!-- MEMBER SUMMARY -->
+            <div class="member-summary">
+
+                <div class="member-stat-card">
+                    <p>Total Members</p>
+                    <h2 id="totalMembers">0</h2>
+                </div>
+
+                <div class="member-stat-card">
+                    <p>Active Members</p>
+                    <h2 id="activeMembers">0</h2>
+                </div>
+
+                <div class="member-stat-card">
+                    <p>Pending Approvals</p>
+                    <h2 id="pendingMembers">0</h2>
+                </div>
+
+                <div class="member-stat-card">
+                    <p>Suspended Members</p>
+                    <h2 id="suspendedMembers">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- MEMBERS PANEL -->
+            <div class="members-panel">
+
+                <div class="members-toolbar">
+
+                    <div>
+                        <h2>All Members</h2>
+                        <p>Search and manage registered members.</p>
+                    </div>
+
+                    <button type="button" id="addMemberBtn">
+                        + Add Member
+                    </button>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="member-filters">
+
+                    <input
+                        type="search"
+                        id="memberSearch"
+                        placeholder="Search by name, email or membership number..."
+                    >
+
+                    <select id="memberStatusFilter">
+                        <option value="all">All Statuses</option>
+                        <option value="active">Active</option>
+                        <option value="pending">Pending</option>
+                        <option value="suspended">Suspended</option>
+                    </select>
+
+                </div>
+
+
+                <!-- MEMBERS TABLE -->
+                <div class="table-container">
+
+                    <table class="members-table">
+
+                        <thead>
+                            <tr>
+                                <th>Member</th>
+                                <th>Membership No.</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Date Joined</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="membersTable">
+
+                            <tr>
+                                <td colspan="7">
+                                    Loading members...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/admin-members.js"></script>
+
+</body>
+</html>
+

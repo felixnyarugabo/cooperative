@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | My Savings</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/saving.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">Overview</a>
+            <a href="savings.html" class="active">My Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">My Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="profile.html">My Profile</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h2>My Savings</h2>
+                <p>Manage and monitor your savings account.</p>
+            </div>
+
+            <div class="header-profile">
+
+                <div class="profile-avatar">M</div>
+
+                <div>
+                    <h4 id="memberName">Member Name</h4>
+                    <small>Cooperative Member</small>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- SAVINGS CONTENT -->
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h2>Savings Overview</h2>
+                <p>View your savings balance and account activities.</p>
+            </div>
+
+
+            <!-- SAVINGS SUMMARY -->
+            <div class="savings-summary">
+
+                <div class="savings-card main-savings-card">
+
+                    <p>Total Savings Balance</p>
+
+                    <h1 id="savingsBalance">KSh 250,000</h1>
+
+                    <span>Your current accumulated savings</span>
+
+                </div>
+
+
+                <div class="savings-card">
+
+                    <p>Total Deposits</p>
+
+                    <h2 id="totalDeposits">KSh 280,000</h2>
+
+                    <span>All savings deposits</span>
+
+                </div>
+
+
+                <div class="savings-card">
+
+                    <p>Total Withdrawals</p>
+
+                    <h2 id="totalWithdrawals">KSh 30,000</h2>
+
+                    <span>All approved withdrawals</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAVINGS ACTIONS -->
+            <div class="savings-actions">
+
+                <div>
+                    <h3>Savings Account</h3>
+                    <p>Review your account activities and balances.</p>
+                </div>
+
+                <div class="savings-buttons">
+
+                    <button type="button" class="deposit-btn">
+                        Deposit
+                    </button>
+
+                    <button type="button" class="withdraw-btn">
+                        Request Withdrawal
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAVINGS HISTORY -->
+            <div class="dashboard-panel savings-history">
+
+                <div class="history-heading">
+
+                    <div>
+                        <h3>Savings History</h3>
+                        <p>Recent deposits and withdrawals.</p>
+                    </div>
+
+                    <select id="savingsFilter">
+                        <option value="all">All Transactions</option>
+                        <option value="deposit">Deposits</option>
+                        <option value="withdrawal">Withdrawals</option>
+                    </select>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table class="savings-table">
+
+                        <thead>
+                            <tr>
+                                <th>Transaction</th>
+                                <th>Reference</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="savingsHistory">
+
+                            <tr>
+                                <td>Monthly Savings</td>
+                                <td>MAS-SAV-001</td>
+                                <td>20 Nov 2026</td>
+                                <td class="deposit-amount">+ KSh 10,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Savings Withdrawal</td>
+                                <td>MAS-SAV-002</td>
+                                <td>15 Nov 2026</td>
+                                <td class="withdrawal-amount">- KSh 5,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Monthly Savings</td>
+                                <td>MAS-SAV-003</td>
+                                <td>10 Nov 2026</td>
+                                <td class="deposit-amount">+ KSh 15,000</td>
+                                <td><span class="approved">Approved</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Monthly Savings</td>
+                                <td>MAS-SAV-004</td>
+                                <td>05 Nov 2026</td>
+                                <td class="deposit-amount">+ KSh 8,000</td>
+                                <td><span class="pending">Pending</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAVINGS INFORMATION -->
+            <div class="dashboard-panel savings-information">
+
+                <h3>Important Information</h3>
+
+                <ul>
+                    <li>All savings transactions must be recorded.</li>
+                    <li>Withdrawals may require cooperative approval.</li>
+                    <li>Always confirm your transaction reference.</li>
+                    <li>Contact the cooperative administrator if you notice an incorrect transaction.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/savings.js"></script>
+
+</body>
+</html>

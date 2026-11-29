@@ -1,0 +1,223 @@
+
+.loan-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.loan-card {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.loan-card p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.loan-card h2 {
+    color: var(--primary-dark);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.loan-card span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.main-loan-card {
+    background: var(--primary-dark);
+}
+
+.main-loan-card p,
+.main-loan-card h2,
+.main-loan-card span {
+    color: var(--white);
+}
+
+.loan-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: var(--primary-light);
+    border-radius: var(--radius);
+}
+
+.loan-actions h2 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.loan-actions p {
+    color: var(--muted);
+}
+
+.loan-actions button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.loan-actions button:hover {
+    background: var(--primary-dark);
+}
+
+.loan-panel {
+    padding: 25px;
+    margin-bottom: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.loan-panel-heading {
+    margin-bottom: 20px;
+}
+
+.loan-panel-heading h2 {
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.loan-panel-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.loan-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.loan-table th,
+.loan-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.loan-table th {
+    color: var(--muted);
+    background: var(--background);
+}
+
+.loan-table td {
+    color: var(--text);
+}
+
+.approved,
+.pending {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.approved {
+    color: #087A50;
+    background: #E8F5EE;
+}
+
+.pending {
+    color: #9A6700;
+    background: #FFF4D6;
+}
+
+.loan-information {
+    padding: 25px;
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius);
+}
+
+.loan-information h3 {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+.loan-information p {
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+    .loan-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .loan-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .loan-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .loan-panel {
+        padding: 15px;
+    }
+}
+
+
+
+/* ==========================================
+   LOAN PAGE IMPROVEMENTS
+========================================== */
+
+/* Card hover effect */
+.loan-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.loan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table hover effect */
+.loan-table tbody tr:hover {
+    background: var(--background);
+}
+
+/* Button focus */
+.loan-actions button:focus {
+    outline: 3px solid var(--primary-light);
+    outline-offset: 3px;
+}
+
+/* Prevent table from breaking layout */
+.loan-panel {
+    min-width: 0;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Mobile button */
+@media (max-width: 600px) {
+    .loan-actions button {
+        width: 100%;
+    }
+}

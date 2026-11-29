@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASFA | My Loans</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/loans.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="savings.html">My Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html" class="active">My Loans</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">My Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>My Loans</h2>
+                <p>Manage your loan applications and active loans</p>
+            </div>
+
+            <div class="header-profile">
+                <span id="memberName">Member</span>
+                <div class="profile-avatar">M</div>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <h1>Loan Overview</h1>
+                <p>View your loan balance, applications and loan history.</p>
+            </div>
+
+            <div class="loan-summary">
+
+                <div class="loan-card main-loan-card">
+                    <p>Active Loan Balance</p>
+                    <h2 id="activeLoanBalance">KSh 0.00</h2>
+                    <span>Outstanding loan amount</span>
+                </div>
+
+                <div class="loan-card">
+                    <p>Total Borrowed</p>
+                    <h2 id="totalBorrowed">KSh 0.00</h2>
+                    <span>Total loan amount received</span>
+                </div>
+
+                <div class="loan-card">
+                    <p>Total Repaid</p>
+                    <h2 id="totalLoanRepaid">KSh 0.00</h2>
+                    <span>Payments made toward loans</span>
+                </div>
+
+            </div>
+
+            <div class="loan-actions">
+                <div>
+                    <h2>Need financial support?</h2>
+                    <p>Submit a loan application for review by your cooperative.</p>
+                </div>
+
+                <button type="button" id="applyLoanBtn">Apply for a Loan</button>
+            </div>
+
+            <div class="loan-panel">
+
+                <div class="loan-panel-heading">
+                    <div>
+                        <h2>My Loan Applications</h2>
+                        <p>Track the status of your applications.</p>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table class="loan-table">
+                        <thead>
+                            <tr>
+                                <th>Application ID</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Purpose</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                       <tbody id="loanApplications">
+    <tr>
+        <td colspan="5">Loading loan applications...</td>
+    </tr>
+</tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <div class="loan-information">
+                <h3>Loan Information</h3>
+                <p>
+                    All loan applications are subject to cooperative
+                    policies and approval by authorized administrators.
+                </p>
+                <p>
+                    Contact your cooperative administrator if you have
+                    questions about your loan balance or application.
+                </p>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/loans.js"></script>
+</body>
+</html>

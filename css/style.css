@@ -1,0 +1,1425 @@
+
+/* ==========================================
+   MASFA COOPERATIVE MANAGEMENT SYSTEM
+   PREMIUM CORPORATE GREEN DESIGN
+========================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* ROOT VARIABLES */
+:root {
+    --primary: #087A50;
+    --primary-dark: #064B35;
+    --primary-deep: #032F23;
+    --primary-light: #E8F5EE;
+    --accent: #B9E4C9;
+    --white: #FFFFFF;
+    --background: #F7FAF8;
+    --text: #172D24;
+    --muted: #718078;
+    --border: #E5ECE7;
+    --shadow: 0 15px 45px rgba(5, 61, 40, 0.08);
+    --radius: 16px;
+}
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: linear-gradient(135deg, #119765, #064B35);
+    border-radius: 13px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    box-shadow: 0 5px 15px rgba(8,122,80,0.2);
+}
+
+.logo strong {
+    display: block;
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-dark);
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1.1px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4A5B51;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.menu-toggle {
+    display: none;
+    color: var(--primary-dark);
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 23px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    color: white;
+    background: linear-gradient(135deg, #0B9662, #087A50);
+    border: 1px solid var(--primary);
+    box-shadow: 0 5px 15px rgba(8,122,80,0.15);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 9px 22px rgba(8,122,80,0.23);
+}
+
+.btn-outline {
+    color: var(--primary);
+    background: white;
+    border: 1px solid #C9DDD1;
+}
+
+.btn-outline:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+}
+
+.btn-large {
+    padding: 15px 27px;
+    font-size: 14px;
+}
+
+.btn-light {
+    background: white;
+    color: var(--primary-dark);
+}
+
+.btn-light:hover {
+    background: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0 115px;
+    color: white;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(66,178,119,0.23), transparent 28%),
+        radial-gradient(circle at 5% 90%, rgba(57,146,104,0.2), transparent 35%),
+        linear-gradient(120deg, #032F23, #07563B 65%, #087A50);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 50%;
+    right: -160px;
+    top: -210px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.hero .eyebrow {
+    color: #A8E6C0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(39px, 5vw, 59px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 23px;
+}
+
+.hero h1 span {
+    color: #A9E6BF;
+}
+
+.hero-text > p {
+    max-width: 560px;
+    color: #D4E9DD;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-buttons .btn-outline {
+    color: white;
+    background: transparent;
+    border-color: rgba(255,255,255,0.5);
+}
+
+.hero-buttons .btn-outline:hover {
+    background: white;
+    color: var(--primary-dark);
+}
+
+.hero-note {
+    margin-top: 28px;
+    color: #C0DCCE;
+    font-size: 12px;
+}
+
+/* HERO VISUAL CARD */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-card {
+    width: 100%;
+    max-width: 410px;
+    padding: 43px 35px;
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 22px;
+    background: rgba(255,255,255,0.97);
+    color: var(--text);
+    text-align: center;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.2);
+}
+
+.visual-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 22px;
+    display: grid;
+    place-items: center;
+    background: var(--primary-light);
+    border-radius: 24px;
+    font-size: 48px;
+}
+
+.visual-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-dark);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.visual-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.visual-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 30px;
+    padding-top: 23px;
+    border-top: 1px solid var(--border);
+}
+
+.visual-stats strong {
+    display: block;
+    color: var(--primary);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.visual-stats span {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-dark);
+    font-size: clamp(28px, 4vw, 39px);
+    line-height: 1.25;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.centered {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    background: #F6FAF7;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.info-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.025);
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.card-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: var(--primary-light);
+    border-radius: 15px;
+    font-size: 29px;
+    margin-bottom: 23px;
+}
+
+.info-card h3 {
+    color: var(--primary-dark);
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    margin-bottom: 13px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features {
+    background: white;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.feature-card {
+    background: white;
+    padding: 33px 29px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: #A8D4B7;
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #E5F5EB, #F2F9F4);
+    border-radius: 15px;
+    font-size: 29px;
+    margin-bottom: 23px;
+}
+
+.feature-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-dark);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.how-it-works {
+    background: #F5F9F6;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step-card {
+    position: relative;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 30px 24px;
+    transition: 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.step-number {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: var(--primary);
+    border-radius: 13px;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+
+.step-card h3 {
+    color: var(--primary-dark);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =========================
+   CALL TO ACTION
+========================= */
+
+.cta-section {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0;
+    text-align: center;
+    color: white;
+    background: linear-gradient(120deg, #064B35, #087A50);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cta-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(29px, 4vw, 42px);
+    letter-spacing: -1px;
+    margin-bottom: 17px;
+}
+
+.cta-content p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #D0E9DB;
+    font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #06291E;
+    color: white;
+    padding-top: 75px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 60px;
+}
+
+.footer-logo {
+    color: white;
+    margin-bottom: 22px;
+}
+
+.footer-logo strong {
+    color: white;
+}
+
+.footer-logo small {
+    color: #AFC9B8;
+}
+
+.footer-about p {
+    max-width: 340px;
+    color: #B6CBBE;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #B6CBBE;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: white;
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #244A39;
+    padding: 24px 15px;
+    text-align: center;
+    color: #AFC4B7;
+    font-size: 12px;
+}
+
+/* =========================
+   RESPONSIVE TABLETS
+========================= */
+
+@media (max-width: 1000px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 760px) {
+
+    .navbar {
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 2;
+    }
+
+    .nav-links {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 0;
+        font-size: 14px;
+    }
+
+    .nav-buttons {
+        order: 4;
+        width: 100%;
+    }
+
+    .nav-buttons .btn {
+        flex: 1;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: -1.3px;
+    }
+
+    .hero-visual {
+        margin-top: 5px;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .about-cards,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .cta-section {
+        padding: 65px 0;
+    }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 400px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .visual-card {
+        padding: 30px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #91D6AD;
+    outline-offset: 4px;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+
+
+
+
+
+/* ==================================
+   MASFA REGISTRATION PAGE
+================================== */
+
+.auth-page {
+    min-height: 100vh;
+    background: #F5F9F6;
+}
+
+.auth-header {
+    min-height: 85px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.back-home {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.back-home:hover {
+    color: var(--primary-dark);
+}
+
+.auth-container {
+    width: min(1100px, 90%);
+    margin: 55px auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.auth-intro h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px, 5vw, 52px);
+    line-height: 1.2;
+    color: var(--primary-dark);
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.auth-intro h1 span {
+    color: var(--primary);
+}
+
+.auth-intro > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 430px;
+}
+
+.auth-benefits {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    color: #345C46;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth-form-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 50px rgba(5,61,40,0.07);
+}
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    color: var(--primary-dark);
+    margin-bottom: 7px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #344B3D;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    background: #FAFCFA;
+    border: 1px solid #DDE7E0;
+    border-radius: 9px;
+    outline: none;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(8,122,80,0.09);
+}
+
+.form-group input::placeholder {
+    color: #A4B0A8;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.input-hint {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.terms-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 23px 0;
+}
+
+.terms-row input {
+    margin-top: 5px;
+    accent-color: var(--primary);
+    flex-shrink: 0;
+}
+
+.terms-row label {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.terms-row a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.register-btn {
+    width: 100%;
+    min-height: 50px;
+    font-size: 14px;
+    border: none;
+}
+
+.form-message {
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: #B42318;
+}
+
+.auth-divider {
+    text-align: center;
+    margin: 25px 0 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.login-link {
+    display: block;
+    text-align: center;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.login-link:hover {
+    color: var(--primary-dark);
+}
+
+.security-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 27px;
+}
+
+.auth-footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    font-size: 11px;
+    border-top: 1px solid var(--border);
+    background: white;
+}
+
+@media (max-width: 850px) {
+    .auth-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        max-width: 550px;
+        margin: 40px auto;
+    }
+
+    .auth-intro {
+        text-align: center;
+    }
+
+    .auth-intro > p {
+        margin: auto;
+    }
+
+    .auth-benefits {
+        display: inline-flex;
+        text-align: left;
+    }
+}
+
+@media (max-width: 500px) {
+    .auth-header {
+        padding: 14px 5%;
+    }
+
+    .auth-header .logo strong {
+        font-size: 17px;
+    }
+
+    .auth-header .logo small {
+        font-size: 7px;
+    }
+
+    .back-home {
+        font-size: 11px;
+    }
+
+    .auth-form-card {
+        padding: 25px 19px;
+    }
+
+    .auth-intro h1 {
+        font-size: 36px;
+    }
+}
+
+
+
+
+/* ==================================
+   MASFA LOGIN PAGE
+================================== */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0 25px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.remember-option input {
+    accent-color: var(--primary);
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+.login-options > a {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.login-options > a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+@media (max-width: 400px) {
+    .login-options {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+/* ==================================
+   MASFA FORGOT PASSWORD PAGE
+================================== */
+
+.forgot-password-page {
+    min-height: 100vh;
+    background: #F5F9F6;
+}
+
+/* FORGOT PASSWORD INTRO */
+
+.auth-intro .eyebrow {
+    color: var(--primary);
+}
+
+.auth-intro h1 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-dark);
+    font-size: clamp(38px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.auth-intro h1 span {
+    color: var(--primary);
+}
+
+.auth-intro > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* BENEFITS */
+
+.auth-benefits {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    color: #345C46;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* FORGOT PASSWORD CARD */
+
+.auth-form-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 50px rgba(5,61,40,0.07);
+}
+
+/* FORM HEADING */
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    color: var(--primary-dark);
+    margin-bottom: 7px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* INPUT */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #344B3D;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    background: #FAFCFA;
+    border: 1px solid #DDE7E0;
+    border-radius: 9px;
+    outline: none;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(8,122,80,0.09);
+}
+
+.form-group input::placeholder {
+    color: #A4B0A8;
+}
+
+/* RESET BUTTON */
+
+.register-btn {
+    width: 100%;
+    min-height: 50px;
+    font-size: 14px;
+    border: none;
+}
+
+/* FORM MESSAGE */
+
+.form-message {
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: #B42318;
+}
+
+.form-message.success {
+    color: var(--primary);
+}
+
+/* BACK TO LOGIN */
+
+.auth-divider {
+    text-align: center;
+    margin: 25px 0 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.login-link {
+    display: block;
+    text-align: center;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.login-link:hover {
+    color: var(--primary-dark);
+}
+
+/* SECURITY NOTE */
+
+.security-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 27px;
+}
+
+/* FOOTER */
+
+.auth-footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    font-size: 11px;
+    border-top: 1px solid var(--border);
+    background: white;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 850px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        max-width: 550px;
+        margin: 40px auto;
+    }
+
+    .auth-intro {
+        text-align: center;
+    }
+
+    .auth-intro > p {
+        margin: auto;
+    }
+
+    .auth-benefits {
+        display: inline-flex;
+        text-align: left;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 500px) {
+
+    .auth-header {
+        padding: 14px 5%;
+    }
+
+    .auth-header .logo strong {
+        font-size: 17px;
+    }
+
+    .auth-header .logo small {
+        font-size: 7px;
+    }
+
+    .back-home {
+        font-size: 11px;
+    }
+
+    .auth-form-card {
+        padding: 25px 19px;
+    }
+
+    .auth-intro h1 {
+        font-size: 36px;
+    }
+}
+
+
+
+
+
+
+
+
+/* RESET PASSWORD PAGE */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: var(--primary-dark);
+}
+
+.form-message.success {
+    color: var(--primary);
+}
+
+.input-hint {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 6px;
+}
+

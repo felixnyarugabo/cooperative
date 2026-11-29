@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Member Dashboard</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Member Portal</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="active">Overview</a>
+
+            <a href="savings.html">My Savings</a>
+
+            <a href="contributions.html">Contributions</a>
+
+            <a href="loans.html">Loans</a>
+
+            <a href="repayments.html">Repayments</a>
+
+            <a href="groups.html">My Groups</a>
+
+            <a href="announcements.html">Announcements</a>
+
+            <a href="profile.html">My Profile</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div class="header-welcome">
+
+                <h2>Dashboard</h2>
+
+                <p id="welcomeMessage">
+                    Welcome back, Member!
+                </p>
+
+                <p id="currentDate"></p>
+
+            </div>
+
+
+            <!-- MEMBER PROFILE -->
+            <div class="header-profile">
+
+                <div class="profile-avatar">
+                    M
+                </div>
+
+                <div>
+                    <h4 id="memberName">Member Name</h4>
+
+                    <small>Cooperative Member</small>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <h2>Account Overview</h2>
+
+                <p>
+                    Monitor your savings, contributions,
+                    loans and cooperative activities.
+                </p>
+
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="summary-grid">
+
+                <!-- SAVINGS -->
+                <div class="summary-card">
+
+                    <p>Total Savings</p>
+
+                    <h2 id="totalSavings">
+                        KSh 25,000
+                    </h2>
+
+                    <span>My accumulated savings</span>
+
+                </div>
+
+
+                <!-- CONTRIBUTIONS -->
+                <div class="summary-card">
+
+                    <p>Total Contributions</p>
+
+                    <h2 id="totalContributions">
+                        KSh 12,000
+                    </h2>
+
+                    <span>Your recorded contributions</span>
+
+                </div>
+
+
+                <!-- ACTIVE LOAN -->
+                <div class="summary-card">
+
+                    <p>Active Loan</p>
+
+                    <h2 id="activeLoan">
+                        KSh 8,000
+                    </h2>
+
+                    <span>Outstanding loan balance</span>
+
+                </div>
+
+
+                <!-- REPAYMENTS -->
+                <div class="summary-card">
+
+                    <p>Loan Repayments</p>
+
+                    <h2 id="totalRepayments">
+                        KSh 2,000
+                    </h2>
+
+                    <span>Total amount repaid</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOWER DASHBOARD SECTIONS -->
+            <div class="dashboard-sections">
+
+
+                <!-- RECENT TRANSACTIONS -->
+                <div class="dashboard-panel">
+
+    <h3>Recent Transactions</h3>
+
+    <div id="transactionsList"></div>
+
+</div>
+
+
+                <!-- ACCOUNT INFORMATION -->
+                <div class="dashboard-panel">
+
+                    <h3>Account Information</h3>
+
+                    <div class="account-info">
+
+                        <div>
+                            <p>Member Name</p>
+
+                            <strong id="accountMemberName">
+                                Member Name
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="account-info">
+
+                        <div>
+                            <p>Membership Number</p>
+
+                            <strong id="membershipNumber">
+                                MASFA-001
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="account-info">
+
+                        <div>
+                            <p>Account Status</p>
+
+                            <strong class="status-active">
+                                Active
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/main.js"></script>
+<script src="/cooperative-platform/frontend/js/dashboard.js"></script>
+
+</body>
+</html>

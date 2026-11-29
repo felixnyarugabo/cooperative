@@ -1,0 +1,298 @@
+
+/* ==========================================
+   MASFA ADMIN REPORTS
+========================================== */
+
+
+/* PAGE HEADING */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h2 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+
+/* REPORT SUMMARY */
+
+.report-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.summary-card p {
+    color: var(--primary-dark);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+/* REPORT PANELS */
+
+.dashboard-panel {
+    background: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.report-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.report-heading h2 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.report-heading p {
+    color: var(--muted);
+}
+
+
+/* REPORT FORM */
+
+.report-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    color: var(--text);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+}
+
+.report-form-actions {
+    margin-top: 25px;
+}
+
+.report-form-actions button,
+.report-heading button {
+    padding: 12px 20px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.report-form-actions button:hover,
+.report-heading button:hover {
+    background: var(--primary-dark);
+}
+
+
+/* REPORT RESULTS */
+
+.report-result {
+    width: 100%;
+}
+
+.report-result-header {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 20px;
+}
+
+.report-result-header h3 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.report-result-header p {
+    color: var(--muted);
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.report-table th,
+.report-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+.report-table th {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+.report-table td {
+    color: var(--text);
+}
+
+
+/* REPORT INFORMATION */
+
+.report-information {
+    padding: 25px;
+    background: var(--primary-light);
+    border-radius: var(--radius);
+    margin-bottom: 25px;
+}
+
+.report-information h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.report-information p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .report-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .report-filter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .report-summary,
+    .report-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .report-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .report-heading button {
+        width: 100%;
+    }
+
+    .dashboard-panel {
+        padding: 18px;
+    }
+
+}
+
+
+
+/* ==========================================
+   PRINT REPORT
+========================================== */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .sidebar,
+    .dashboard-header,
+    .page-heading,
+    .report-summary,
+    .dashboard-panel:first-of-type,
+    .report-information,
+    #printReportBtn {
+        display: none !important;
+    }
+
+    .dashboard {
+        display: block;
+    }
+
+    .dashboard-main {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .dashboard-content {
+        padding: 0;
+    }
+
+    .dashboard-panel {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+    }
+
+    .report-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .report-table th,
+    .report-table td {
+        border: 1px solid #000;
+        color: #000;
+    }
+
+}

@@ -1,0 +1,230 @@
+
+/* ==========================================
+   MASFA COOPERATIVE MANAGEMENT
+   PREMIUM CORPORATE GREEN DESIGN
+========================================== */
+
+.cooperative-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.cooperative-stat-card {
+    padding: 23px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.cooperative-stat-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.cooperative-stat-card h2 {
+    color: var(--primary-dark);
+    font-size: 27px;
+}
+
+.cooperatives-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.cooperatives-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.cooperatives-toolbar h2 {
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.cooperatives-toolbar p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.cooperatives-toolbar button {
+    padding: 12px 18px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cooperatives-toolbar button:hover {
+    background: var(--primary-dark);
+}
+
+.cooperative-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.cooperative-filters input,
+.cooperative-filters select {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+    outline: none;
+}
+
+.cooperative-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.cooperative-filters input:focus,
+.cooperative-filters select:focus {
+    border-color: var(--primary);
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.cooperatives-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.cooperatives-table th,
+.cooperatives-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.cooperatives-table th {
+    color: var(--muted);
+    background: var(--background);
+    font-weight: 700;
+}
+
+.cooperatives-table td {
+    color: var(--text);
+}
+
+.cooperative-active,
+.cooperative-pending,
+.cooperative-suspended {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.cooperative-active {
+    background: #E8F5EE;
+    color: #087A50;
+}
+
+.cooperative-pending {
+    background: #FFF4D6;
+    color: #9A6700;
+}
+
+.cooperative-suspended {
+    background: #FCE8E8;
+    color: #B42318;
+}
+
+.view-cooperative-btn {
+    padding: 7px 13px;
+    border: 1px solid var(--primary);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.view-cooperative-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .cooperative-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .cooperative-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .cooperative-stat-card {
+        padding: 16px;
+    }
+
+    .cooperative-stat-card h2 {
+        font-size: 23px;
+    }
+
+    .cooperatives-panel {
+        padding: 16px;
+    }
+
+    .cooperatives-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .cooperatives-toolbar button {
+        width: 100%;
+    }
+
+    .cooperative-filters {
+        flex-direction: column;
+    }
+
+    .cooperative-filters input,
+    .cooperative-filters select {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .cooperative-summary {
+        grid-template-columns: 1fr;
+    }
+
+}

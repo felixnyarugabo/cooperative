@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Manage Contributions</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-contributions.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html" class="active">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Contributions Management</h1>
+                <p>Monitor and manage member contributions across MASFA.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+
+                <div>
+                    <h2>Contributions Overview</h2>
+                    <p>Review contribution payments and approval records.</p>
+                </div>
+
+            </div>
+
+
+            <!-- CONTRIBUTION SUMMARY -->
+            <div class="contribution-summary">
+
+                <div class="contribution-card main-contribution">
+                    <p>Total Contributions</p>
+                    <h2 id="totalContributions">KSh 0</h2>
+                    <span>Total approved contribution amount</span>
+                </div>
+
+                <div class="contribution-card">
+                    <p>This Month</p>
+                    <h2 id="monthlyContribution">KSh 0</h2>
+                    <span>Approved contributions this month</span>
+                </div>
+
+                <div class="contribution-card">
+                    <p>Pending Contributions</p>
+                    <h2 id="pendingContributions">KSh 0</h2>
+                    <span>Awaiting administrator review</span>
+                </div>
+
+            </div>
+
+
+            <!-- CONTRIBUTION HISTORY -->
+            <div class="contribution-panel">
+
+                <div class="contribution-heading">
+
+                    <div>
+                        <h2>All Member Contributions</h2>
+                        <p>Review and manage contribution records.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="contribution-actions">
+
+                    <input
+                        type="search"
+                        id="contributionSearch"
+                        placeholder="Search member or reference..."
+                    >
+
+                    <select id="contributionFilter">
+                        <option value="all">All Contributions</option>
+                        <option value="approved">Approved</option>
+                        <option value="pending">Pending</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table class="contribution-table">
+
+                        <thead>
+                            <tr>
+                                <th>Reference</th>
+                                <th>Member Name</th>
+                                <th>Membership Number</th>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="contributionsHistory">
+
+                            <!-- JavaScript will display records here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION -->
+            <div class="contribution-information">
+
+                <h3>Contribution Management Information</h3>
+
+                <p>
+                    Administrators can monitor member contributions,
+                    review pending payments and maintain contribution records.
+                </p>
+
+                <p>
+                    Ensure that every contribution is properly verified
+                    before approving its status.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/cooperative-platform/frontend/js/admin-contributions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MASFA | Manage Repayments</title>
+
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/style.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/dashboard.css">
+    <link rel="stylesheet" href="/cooperative-platform/frontend/css/admin-repayments.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <h2>MASFA</h2>
+            <p>Administration</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="members.html">Manage Members</a>
+            <a href="cooperatives.html">Cooperatives</a>
+            <a href="savings.html">Savings</a>
+            <a href="contributions.html">Contributions</a>
+            <a href="loans.html">Loan Applications</a>
+            <a href="repayments.html" class="active">Repayments</a>
+            <a href="groups.html">Manage Groups</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="reports.html">Reports</a>
+            <a href="profile.html">Admin Profile</a>
+            <a href="settings.html">System Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="../login.html">Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+            <div>
+                <h1>Manage Repayments</h1>
+                <p>Monitor and manage member loan repayments.</p>
+            </div>
+
+            <div class="admin-info">
+                <span id="adminName">System Administrator</span>
+            </div>
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- PAGE HEADING -->
+            <div class="page-heading">
+                <h2>Repayment Overview</h2>
+                <p>Review repayment records and track outstanding loan balances.</p>
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="repayment-summary">
+
+                <div class="summary-card">
+                    <h3>Total Repayments</h3>
+                    <p id="totalRepayments">KSh 0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>This Month</h3>
+                    <p id="monthlyRepayments">KSh 0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Repayments</h3>
+                    <p id="pendingRepayments">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Outstanding Balance</h3>
+                    <p id="outstandingBalance">KSh 0</p>
+                </div>
+
+            </div>
+
+
+            <!-- REPAYMENT RECORDS -->
+            <div class="dashboard-panel">
+
+                <div class="repayment-heading">
+                    <div>
+                        <h2>Repayment Records</h2>
+                        <p>View and manage member repayment transactions.</p>
+                    </div>
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="repayment-actions">
+
+                    <input
+                        type="text"
+                        id="repaymentSearch"
+                        placeholder="Search member, loan number or membership number..."
+                    >
+
+                    <select id="repaymentStatusFilter">
+                        <option value="all">All Repayments</option>
+                        <option value="approved">Approved</option>
+                        <option value="pending">Pending</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table class="repayment-table">
+
+                        <thead>
+                            <tr>
+                                <th>Transaction No.</th>
+                                <th>Member Name</th>
+                                <th>Membership No.</th>
+                                <th>Loan No.</th>
+                                <th>Amount Paid</th>
+                                <th>Payment Method</th>
+                                <th>Payment Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="repaymentsTable">
+
+                            <!-- JavaScript will display repayment records here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMATION SECTION -->
+            <div class="repayment-information">
+
+                <h3>Repayment Management</h3>
+
+                <p>
+                    Administrators can monitor repayment transactions,
+                    review payment statuses and track outstanding loan balances.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/cooperative-platform/frontend/js/admin-repayments.js"></script>
+
+</body>
+</html>
+
+

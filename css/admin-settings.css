@@ -1,0 +1,195 @@
+
+/* ==========================================
+   MASFA ADMIN SETTINGS
+========================================== */
+
+
+/* PAGE HEADING */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h2 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+
+/* SETTINGS PANELS */
+
+.dashboard-panel {
+    padding: 25px;
+    margin-bottom: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.settings-heading {
+    margin-bottom: 25px;
+}
+
+.settings-heading h2 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.settings-heading p {
+    color: var(--muted);
+}
+
+
+/* SETTINGS FORMS */
+
+.settings-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    color: var(--text);
+    outline: none;
+    font: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* SETTINGS OPTIONS */
+
+.settings-options {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.settings-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.settings-option h3 {
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.settings-option p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.settings-option input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+
+/* SETTINGS BUTTONS */
+
+.settings-actions {
+    margin-top: 25px;
+}
+
+.settings-actions button {
+    padding: 12px 22px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.settings-actions button:hover {
+    background: var(--primary-dark);
+}
+
+
+/* SETTINGS INFORMATION */
+
+.settings-information {
+    padding: 25px;
+    margin-bottom: 25px;
+    background: var(--primary-light);
+    border-radius: var(--radius);
+}
+
+.settings-information h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.settings-information p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .settings-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-panel {
+        padding: 18px;
+    }
+
+    .settings-option {
+        align-items: flex-start;
+    }
+
+    .settings-actions button {
+        width: 100%;
+    }
+
+}

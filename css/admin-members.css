@@ -1,0 +1,257 @@
+
+.member-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.member-stat-card {
+    padding: 23px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.member-stat-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.member-stat-card h2 {
+    color: var(--primary-dark);
+    font-size: 27px;
+}
+
+.members-panel {
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.members-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.members-toolbar h2 {
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.members-toolbar p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.members-toolbar button {
+    padding: 12px 18px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.members-toolbar button:hover {
+    background: var(--primary-dark);
+}
+
+.member-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.member-filters input,
+.member-filters select {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+}
+
+.member-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.members-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+.members-table th,
+.members-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.members-table th {
+    color: var(--muted);
+    background: var(--background);
+}
+
+.members-table td {
+    color: var(--text);
+}
+
+.member-active,
+.member-pending,
+.member-suspended {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.member-active {
+    background: #E8F5EE;
+    color: #087A50;
+}
+
+.member-pending {
+    background: #FFF4D6;
+    color: #9A6700;
+}
+
+.member-suspended {
+    background: #FCE8E8;
+    color: #B42318;
+}
+
+.view-member-btn {
+    padding: 7px 13px;
+    border: 1px solid var(--primary);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.view-member-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+@media (max-width: 1000px) {
+    .member-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .member-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .members-toolbar,
+    .member-filters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .members-panel {
+        padding: 15px;
+    }
+}
+
+
+
+/* ==========================================
+   MEMBER PAGE RESPONSIVE DESIGN
+========================================== */
+
+.member-summary {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.members-panel {
+    min-width: 0;
+    width: 100%;
+}
+
+.member-filters input,
+.member-filters select {
+    min-width: 0;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.members-table {
+    width: 100%;
+    min-width: 900px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .member-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .member-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .member-stat-card {
+        padding: 16px;
+    }
+
+    .member-stat-card h2 {
+        font-size: 23px;
+    }
+
+    .members-panel {
+        padding: 16px;
+    }
+
+    .members-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .members-toolbar button {
+        width: 100%;
+    }
+
+    .member-filters {
+        flex-direction: column;
+    }
+
+    .member-filters input,
+    .member-filters select {
+        width: 100%;
+    }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .member-summary {
+        grid-template-columns: 1fr;
+    }
+}
